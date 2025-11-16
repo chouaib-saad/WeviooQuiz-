@@ -1,0 +1,45 @@
+# Backend
+backend/.env
+backend/.env.local
+backend/.env.*.local
+backend/var/
+backend/vendor/
+backend/public/bundles/
+backend/.phpunit.result.cache
+backend/coverage/
+
+# Frontend
+QuizFront/node_modules/
+QuizFront/dist/
+QuizFront/.env.local
+QuizFront/.env.*.local
+QuizFront/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.class
